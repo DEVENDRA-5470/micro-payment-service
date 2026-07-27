@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+python-jose[cryptography]
+python-dotenv
+pydantic-settings
+httpx
+slowapi
+razorpay
